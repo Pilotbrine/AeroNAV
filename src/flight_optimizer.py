@@ -8,8 +8,8 @@ from datetime import datetime, timedelta
 import numpy as np
 
 # API keys
-AERODATABOX_KEY = "cc6c5307bfmshc5fcc44eee96f40p1356d4jsn4591ecfadea2"
-OWM_KEY = "db708f843c1310d2a6fab3b445758485"
+AERODATABOX_KEY = "Your Api Key"
+OWM_KEY = "Your Api Key"
 
 # Headers for AeroDataBox API
 HEADERS = {
